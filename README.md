@@ -1,7 +1,6 @@
 # Pharmaware marketing site
 
 The public website for Pharmaware: one page, built with Next.js (App Router), TypeScript and plain CSS.
-The approved design it follows is in `../pharmaware-site-design/index.html`.
 
 ## Run it locally
 
@@ -42,7 +41,7 @@ Put these in `.env.local`, which git ignores. Never commit real values.
 ## Deploy to Vercel
 
 1. Push the repository to GitHub and import it at https://vercel.com/new.
-2. Set **Root Directory** to `pharmaware-marketing`. Vercel detects Next.js and pnpm; leave
+2. Leave **Root Directory** at the top of the repository. Vercel detects Next.js and pnpm; leave
    the build settings as they are.
 3. Under **Environment Variables**, add the variables above for Production. Add them for Preview too
    if the form should send from preview deployments.
