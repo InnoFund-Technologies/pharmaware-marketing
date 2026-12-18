@@ -1,0 +1,61 @@
+.tour {
+  background:
+    radial-gradient(50% 60% at 100% 0%, color-mix(in srgb, var(--v1) 9%, transparent), transparent 70%),
+    radial-gradient(40% 50% at 0% 100%, color-mix(in srgb, var(--v2) 7%, transparent), transparent 70%),
+    var(--soft);
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.top :global(.lead) {
+  max-width: 44ch;
+}
+
+/* The row scrolls sideways, which clips anything outside its padding. The 5px
+   of padding (cancelled by the margins) leaves room for the focus ring. */
+.tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin: 27px -5px 19px;
+  padding: 5px;
+}
+
+.tabs button {
+  flex: none;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font: 500 15px var(--body-font);
+  cursor: pointer;
+}
+
+.tabs button[aria-selected="true"] {
+  background: var(--grad);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(122, 53, 224, 0.35);
+}
+
+.tour figure {
+  margin: 0;
+}
+
+.tour figcaption {
+  margin-top: 16px;
+  color: var(--mute);
+  max-width: 70ch;
+}
+
+.tour figcaption b {
+  color: var(--ink);
+}

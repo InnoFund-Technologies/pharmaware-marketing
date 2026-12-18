@@ -1,0 +1,38 @@
+.steps {
+  list-style: none;
+  margin: 48px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 16px;
+  counter-reset: s;
+}
+
+.steps li {
+  position: relative;
+  padding: 22px 20px 24px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.steps li::before {
+  counter-increment: s;
+  content: counter(s);
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--grad);
+  color: #fff;
+  font: 600 15px var(--head-font);
+  margin-bottom: 14px;
+  box-shadow: 0 6px 16px rgba(122, 53, 224, 0.4);
+}
+
+.steps li p {
+  color: var(--mute);
+  font-size: 15px;
+  margin-top: 6px;
+}

@@ -1,0 +1,61 @@
+.form {
+  position: relative;
+  display: grid;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form input,
+.form textarea {
+  font: 16px var(--body-font);
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.form textarea {
+  min-height: 96px;
+  resize: vertical;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: 14px;
+}
+
+.form .submit {
+  background: var(--grad);
+  color: #fff;
+  justify-self: start;
+  box-shadow: 0 8px 22px rgba(122, 53, 224, 0.4);
+}
+
+.form .submit[aria-disabled="true"] {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+.message {
+  font-size: 14px;
+  color: var(--mute);
+  min-height: 1.4em;
+}
+
+/* Hidden from people; bots that fill in every field give themselves away. */
+.trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

@@ -1,0 +1,27 @@
+.intro {
+  margin-top: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 20px;
+  margin-top: 48px;
+}
+
+.card {
+  padding: 22px;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--card);
+}
+
+.card p {
+  color: var(--mute);
+  margin-top: 8px;
+  font-size: 15.5px;
+}
+
+.screenshot {
+  margin-top: 56px;
+}

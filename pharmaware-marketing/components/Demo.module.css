@@ -1,0 +1,57 @@
+.demo {
+  background:
+    radial-gradient(50% 70% at 0% 0%, color-mix(in srgb, var(--v1) 9%, transparent), transparent 70%),
+    radial-gradient(40% 60% at 100% 100%, color-mix(in srgb, var(--v2) 7%, transparent), transparent 70%),
+    var(--soft);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 24px;
+}
+
+.box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: clamp(24px, 3vw, 40px);
+}
+
+.box h2 {
+  font-size: clamp(26px, 3vw, 34px);
+}
+
+.box > p {
+  color: var(--mute);
+  margin-top: 12px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 24px 0 0;
+  display: grid;
+  gap: 14px;
+}
+
+.list li {
+  display: flex;
+  gap: 12px;
+}
+
+.list li b {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--grad);
+  color: #fff;
+  font-size: 14px;
+}
+
+.screenshot {
+  margin-top: 28px;
+}
