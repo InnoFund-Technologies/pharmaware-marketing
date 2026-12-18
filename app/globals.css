@@ -94,7 +94,12 @@ main:focus {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  padding-right: 0.02em;
+  /* The gradient stops at the edge of the text box, but slanted letters lean past
+     it. The padding makes room on every line; the margin keeps the text in place. */
+  padding-right: 0.16em;
+  margin-right: -0.14em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .btn {
